@@ -1,0 +1,20 @@
+title: Spring Core Basics
+description: Documentation-only Spring Core reference for Java freshers
+theme: minima
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+header_pages:
+  - learning-path.md
+  - module-boundaries.md
+  - labs/README.md
+  - assessments/mcqs.md
+  - interview/faqs.md
+exclude:
+  - README.md
